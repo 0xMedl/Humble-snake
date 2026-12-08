@@ -1,3 +1,4 @@
 little snake game compiled with 
-```cc snake.c -lncurses
+```
+cc snake.c -lncurses
 ```
